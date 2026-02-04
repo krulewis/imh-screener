@@ -710,7 +710,7 @@ function ExclusionsTab({ excluded }) {
 // ─────────────────────────────────────────────
 // IMH ANALYSIS TAB (Backend Integration)
 // ─────────────────────────────────────────────
-const API_BASE = import.meta.env.PROD ? '' : '';
+const API_BASE = import.meta.env.VITE_API_URL || '';
 
 function IMHAnalysisTab({ portfolio }) {
   const [selectedStock, setSelectedStock] = useState(null);
